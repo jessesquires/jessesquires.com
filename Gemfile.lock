@@ -70,7 +70,7 @@ GEM
     mercenary (0.4.0)
     pathutil (0.16.2)
       forwardable-extended (~> 2.6)
-    public_suffix (7.0.5)
+    public_suffix (7.1.0)
     rake (13.4.2)
     rb-fsevent (0.11.2)
     rb-inotify (0.11.1)
@@ -104,4 +104,4 @@ DEPENDENCIES
   jekyll-sitemap
 
 BUNDLED WITH
-  4.1.0
+  4.1.1
